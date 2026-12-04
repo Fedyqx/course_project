@@ -6,7 +6,7 @@ Base.metadata.drop_all(engine); Base.metadata.create_all(engine)
 db = SessionLocal()
 admin = User(email="admin@test.ru", name="Администратор", role="admin",
              password_hash=hash_password("admin123"))
-mgr = User(email="manager@test.ru", name="Иван Менеджер",
+mgr = User(email="manager@test.ru", name="Федор Менеджер",
            password_hash=hash_password("manager123"))
 db.add_all([admin, mgr]); db.flush()
 c1 = Client(name="ООО Кай", phone="+7 900 111-22-33")
